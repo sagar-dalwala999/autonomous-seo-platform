@@ -14,6 +14,8 @@ from pathlib import Path
 from styled_doc import Doc, upload_or_update, _access_token
 from md_to_styled import convert
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT / "docs"
 OUT = ROOT / "gdocs" / "out"
