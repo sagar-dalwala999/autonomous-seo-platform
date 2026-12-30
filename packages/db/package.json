@@ -9,7 +9,7 @@
     "validate": "prisma validate",
     "migrate:deploy": "prisma migrate deploy",
     "migrate:diff": "prisma migrate diff",
-    "build": "node init && tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "import:legacy": "tsx src/importer/cli.ts",
